@@ -1,0 +1,138 @@
+# Configuration
+The config file for the script is config.json
+```
+{
+    "debug": false,
+    "language": "english",
+    "steam_login_secure": "",
+    "steam_id": "",
+    "allow_to_sell_item": {
+        "enable": true,
+        "item_type": []
+    },
+    "disallow_to_sell_item" : {
+        "enable": false,
+        "item_type": []
+    },
+    "allow_to_sell_item_detail": {
+        "enable": false,
+        "item_detail_type": []
+    },
+    "disallow_to_sell_item_detail": {
+        "enable": false,
+        "item_detail_type": []
+    },
+    "price_setting": {
+        "lowest_price": null,
+        "highest_price": null,
+        "calculation_formula": "",
+        "least_sells_hours": 36,
+        "hours_least_sells": 25,
+        "least_sell_orders": 20,
+        "least_buy_orders": null,
+        "normal_card": {
+            "lowest_price": null,
+            "highest_price": null
+        },
+        "foil_card": {
+            "lowest_price": null,
+            "highest_price": null
+        },
+        "other_item": {
+            "lowest_price": null,
+            "highest_price": null
+        }
+    }
+}
+```
+- - -
+## `debug`
+### Type
+`boolean`
+### Default
+`false`
+### Explation
+Enable the debug log or disable.  
+`true: Enable, false: disable`
+- - -
+## `language`
+### Type
+`string`
+### Default
+`english`
+### Explation
+The Steam language you are using now.   
+This property is very import because `allow_to_sell_item_detail.item_detail_type` and `disallow_to_sell_item_detail.item_detail_type` use this language to get item detail type name. If the `language` setting is wrong, the script will not match the setting in `allow_to_sell_item_detail.item_detail_type` and `disallow_to_sell_item_detail.item_detail_type` 
+- - -
+## `steam_login_secure`
+### Type
+`string`
+### Default
+`""`
+### Explation
+The Steam Cookie which you now logged in   
+This property must to be set.   
+You can find this property from the web browser which you have logged your account.
+Use google to find out how to get Cookies from your web browser.
+- - -
+## `steam_id`
+### Type
+`string`
+### Default
+`""`
+### Explation
+The Steam ID which you now logged in   
+This property must to be set.   
+- - -
+## `allow_to_sell_item.enable`
+### Type
+`boolean`
+### Default
+`true`
+### Explation
+Enable the `allow_to_sell_item` setting or disable
+`true: Enable, false: disable`
+- - -
+## `allow_to_sell_item.item_type`
+### Type
+`list[int]`
+### Default
+`[]`
+### Explation
+The types of items allowed to sell
+Value | Name | Description
+--- | --- | ---
+20 | TradingCard | Steam trading card, being used for crafting badges 
+21 | FoilTradingCard | Foil variant of `TradingCard`
+3 | ProfileBackground | Profile background to use on your Steam profile (non-foil)
+4 | Emoticon | Emoticon to use in Steam Chat
+5 | BoosterPack | Booster pack containing 3 random cards from a game
+6 | Consumable | Special consumable items that disappear after being used
+7 | SteamGems | Steam gems being used for crafting boosters, sacks included
+8 | ProfileModifier | Special items that can modify Steam profile appearance
+10 | SaleItem | Special items awarded during Steam sales
+11 | Sticker | Special items that can be used on Steam chat
+12 | ChatEffect | Special items that can be used on Steam chat
+13 | MiniProfileBackground | Special background for Steam profile
+14 | AvatarProfileFrame | Special avatar frame for Steam profile
+15 | AnimatedAvatar| Special animated avatar for Steam profile
+
+For example, you want to sell `TradingCard`, `FoilTradingCard`, `Emoticon` and `BoosterPack`, just set `"item_type": [20, 21, 4, 5]`
+- - -
+## `disallow_to_sell_item.enable`
+### Type
+`boolean`
+### Default
+`false`
+### Explation
+Enable the `disallow_to_sell_item` setting or disable
+`true: Enable, false: disable`
+- - -
+## `disallow_to_sell_item.item_type`
+### Type
+`list[int]`
+### Default
+`[]`
+### Explation
+The types of items disallowed to sell   
+Same as the `allow_to_sell_item.item_type`
