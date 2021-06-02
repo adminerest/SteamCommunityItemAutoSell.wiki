@@ -1,0 +1,2 @@
+# 欢迎来到SteamCommunityItemAutoSell wiki!
+本脚本用于自动挂售Steam社区物品到Steam市场

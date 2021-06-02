@@ -214,7 +214,7 @@ The script provides some functions and variables to use.
 `get_history_sales_num(hours: int) -> int`: The history sales number in `hours`. Return type: `int`   
 `get_history_average_price(hours: int, weighted: bool = True) -> float`: The average price in `hours`. `weighted`: Use weighted average calculation or not. Return type: `float`   
 `get_history_highest_price(hours: int) -> float`: The history highest price in `hours`. Return type: `float`
-`sales_push_back(back_num: int) -> float`: The price of `back_num` sales orders shifted backward
+`sales_push_back(back_num: int) -> float`: The price of `back_num` sales orders shifted backward. Return type: `float`
 - - -
 For example: `"calculation_formula": "max(sales_push_back(total_sell_orders * 0.2), get_history_average_price(720))"`
 - - -
@@ -258,7 +258,7 @@ If current buying orders is lower than `price_setting.least_buy_orders`, the ite
 ### Explation
 If the item is normal card and the selling price is lower than the lowest_price, the item will not be sold.
 - - -
-## `price_setting.normal_card.lowest_price`
+## `price_setting.normal_card.highest_price`
 ### Type
 `float`
 ### Default
@@ -274,7 +274,7 @@ If the item is normal card and the selling price is higher than the highest_pric
 ### Explation
 If the item is foil card and the selling price is lower than the lowest_price, the item will not be sold.
 - - -
-## `price_setting.foil_card.lowest_price`
+## `price_setting.foil_card.highest_price`
 ### Type
 `float`
 ### Default
@@ -290,7 +290,7 @@ If the item is foil card and the selling price is higher than the highest_price,
 ### Explation
 If the item is not trading card and the selling price is lower than the lowest_price, the item will not be sold.
 - - -
-## `price_setting.other_item.lowest_price`
+## `price_setting.other_item.highest_price`
 ### Type
 `float`
 ### Default
