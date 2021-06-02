@@ -1,5 +1,7 @@
 # Configuration
-The config file for the script is config.json
+First, copy the `config.example.json` to `config.json`
+The config file for the script is `config.json`
+
 ```
 {
     "debug": false,
