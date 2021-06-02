@@ -136,3 +136,105 @@ Enable the `disallow_to_sell_item` setting or disable
 ### Explation
 The types of items disallowed to sell   
 Same as the `allow_to_sell_item.item_type`
+- - -
+## `allow_to_sell_item_detail.enable`
+### Type
+`boolean`
+### Default
+`false`
+### Explation
+Enable the `allow_to_sell_item_detail` setting or disable
+`true: Enable, false: disable`
+- - -
+## `allow_to_sell_item_detail.item_detail_type`
+### Type
+`list[string]`
+### Default
+`[]`
+### Explation
+The types of items allowed to sell   
+The detail type name from Steam, like `Counter-Strike: Global Offensive Trading Card`   
+You can find it here
+- - -
+## `disallow_to_sell_item_detail.enable`
+### Type
+`boolean`
+### Default
+`false`
+### Explation
+Enable the `disallow_to_sell_item_detail` setting or disable
+`true: Enable, false: disable`
+- - -
+## `disallow_to_sell_item_detail.item_detail_type`
+### Type
+`list[string]`
+### Default
+`[]`
+### Explation
+The types of items disallowed to sell   
+Same as the `allow_to_sell_item_detail.item_detail_type`
+- - -
+## `price_setting.lowest_price`
+### Type
+`float`
+### Default
+`null`
+### Explation
+If the calculated selling price is lower than the lowest price, the item will not be sold. If the `price_setting.lowest_price` is `null`, this setting will disabled.
+- - -
+## `price_setting.highest_price`
+### Type
+`float`
+### Default
+`null`
+### Explation
+If the calculated selling price is higher than the highest price, the item will not be sold. If the `price_setting.highest_price` is `null`, this setting will disabled.
+- - -
+## `price_setting.calculation_formula`
+### Type
+`str`
+### Default
+`null`
+### Explation
+The calculation formula that how you want to calculate the selling price.   
+This property must to be set.   
+Because the code use `eval()` to run this property, so any Python code can be used.   
+The script provides some functions and variables to use. 
+- - -
+#### Variables  
+`highest_buy_price`: current highest buying price   
+`lowest_sell_price`: current lowest selling price   
+`total_buy_orders`: total numbers of buying orders   
+`total_sell_orders`: total numbers of selling orders   
+- - -
+#### Functions
+`get_history_sales_num(hours: int) -> int`: The history sales number in `hours`. Return type: `int`   
+`get_history_average_price(hours: int, weighted: bool = True) -> float`: The average price in `hours`. `weighted`: Use weighted average calculation or not. Return type: `float`   
+`get_history_highest_price(hours: int) -> float`: The history highest price in `hours`. Return type: `float`
+`sales_push_back(back_num: int) -> float`: The price of `back_num` sales orders shifted backward
+- - -
+For example: `"calculation_formula": "max(sales_push_back(total_sell_orders * 0.2), get_history_average_price(720))"`
+- - -
+## `price_setting.least_sells_hours`
+### Type
+`int`
+### Default
+`36`
+### Explation
+If the sales volume is lower than `price_setting.hours_least_sells` within `price_setting.least_sells_hours`, this item will not be sold.
+- - -
+## `price_setting.hours_least_sells`
+### Type
+`int`
+### Default
+`25`
+### Explation
+If the sales volume is lower than `price_setting.hours_least_sells` within `price_setting.least_sells_hours`, this item will not be sold.
+- - -
+## `price_setting.least_sell_orders`
+### Type
+`int`
+### Default
+`20`
+### Explation
+If current selling orders is lower than `price_setting.least_sell_orders`, the item will not be sold.
