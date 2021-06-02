@@ -29,7 +29,7 @@ The config file for the script is config.json
         "least_sells_hours": 36,
         "hours_least_sells": 25,
         "least_sell_orders": 20,
-        "least_buy_orders": null,
+        "least_buy_orders": 0,
         "normal_card": {
             "lowest_price": null,
             "highest_price": null
@@ -238,3 +238,59 @@ If the sales volume is lower than `price_setting.hours_least_sells` within `pric
 `20`
 ### Explation
 If current selling orders is lower than `price_setting.least_sell_orders`, the item will not be sold.
+- - -
+## `price_setting.least_buy_orders`
+### Type
+`int`
+### Default
+`0`
+### Explation
+If current buying orders is lower than `price_setting.least_buy_orders`, the item will not be sold.
+- - -
+## `price_setting.normal_card.lowest_price`
+### Type
+`float`
+### Default
+`null`
+### Explation
+If the item is normal card and the selling price is lower than the lowest_price, the item will not be sold.
+- - -
+## `price_setting.normal_card.lowest_price`
+### Type
+`float`
+### Default
+`null`
+### Explation
+If the item is normal card and the selling price is higher than the highest_price, the item will not be sold.
+- - -
+## `price_setting.foil_card.lowest_price`
+### Type
+`float`
+### Default
+`null`
+### Explation
+If the item is foil card and the selling price is lower than the lowest_price, the item will not be sold.
+- - -
+## `price_setting.foil_card.lowest_price`
+### Type
+`float`
+### Default
+`null`
+### Explation
+If the item is foil card and the selling price is higher than the highest_price, the item will not be sold.
+- - -
+## `price_setting.other_item.lowest_price`
+### Type
+`float`
+### Default
+`null`
+### Explation
+If the item is not trading card and the selling price is lower than the lowest_price, the item will not be sold.
+- - -
+## `price_setting.other_item.lowest_price`
+### Type
+`float`
+### Default
+`null`
+### Explation
+If the item is trading card and the selling price is higher than the highest_price, the item will not be sold.
