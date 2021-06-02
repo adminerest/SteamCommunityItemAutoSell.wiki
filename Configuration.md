@@ -156,8 +156,8 @@ Enable the `allow_to_sell_item_detail` setting or disable
 ### Explation
 The types of items allowed to sell   
 The detail type name from Steam, like `Counter-Strike: Global Offensive Trading Card`   
-You can find it here
-![example](imgs／item_detail.png)
+You can find it here   
+<img src="https://github.com/adminerest/SteamCommunityItemAutoSell/wiki/imgs/item_detail.png" height="500px;" width="300px;"></img>
 - - -
 ## `disallow_to_sell_item_detail.enable`
 ### Type
