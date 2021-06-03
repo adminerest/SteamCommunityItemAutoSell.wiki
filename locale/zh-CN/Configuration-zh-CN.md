@@ -64,7 +64,7 @@
 `english`
 ### 说明
 当前设置的Steam账号的语言   
-简体中文: `schinese`, 繁体中文: `tchinese`
+简体中文: `schinese`, 繁体中文: `tchinese`   
 这个参数非常重要，因为`allow_to_sell_item_detail.item_detail_type`和`disallow_to_sell_item_detail.item_detail_type`受到语言的影响，如果语言不一致会导致脚本与`allow_to_sell_item_detail.item_detail_type`和`disallow_to_sell_item_detail.item_detail_type`限制内容无法匹配
 - - -
 ## `steam_login_secure`
