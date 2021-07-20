@@ -5,6 +5,7 @@ The config file for the script is `config.json`
 ```
 {
     "debug": false,
+    "proxy": "",
     "language": "english",
     "steam_login_secure": "",
     "steam_id": "",
@@ -56,6 +57,21 @@ The config file for the script is `config.json`
 ### Explation
 Enable the debug log or disable.  
 `true: Enable, false: disable`
+- - -
+## `proxy`
+### Type
+`string`
+### Default
+`""`
+### Explation
+http/https/socket5 proxy setting   
+```
+Example:
+"http://127.0.0.1:1087"
+"https://user:pass@10.10.1.10:1080"
+"socks5://127.0.0.1:1080"
+```
+Note: Seems socket5 proxy doesn't working.
 - - -
 ## `language`
 ### Type
