@@ -6,3 +6,4 @@
 * [安装](https://github.com/adminerest/SteamCommunityItemAutoSell/wiki/Installation-zh-CN)
 * [配置](https://github.com/adminerest/SteamCommunityItemAutoSell/wiki/Configuration-zh-CN)
 * [运行脚本](https://github.com/adminerest/SteamCommunityItemAutoSell/wiki/Run-the-script-zh-CN)
+* [更新](https://github.com/adminerest/SteamCommunityItemAutoSell/wiki/Update-zh-CN)
