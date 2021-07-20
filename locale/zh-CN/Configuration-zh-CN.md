@@ -5,6 +5,7 @@
 ```
 {
     "debug": false,
+    "proxy": "",
     "language": "english",
     "steam_login_secure": "",
     "steam_id": "",
@@ -56,6 +57,21 @@
 ### 说明
 是否开启debug日志   
 `true: 开启, false: 不开启`
+- - -
+## `proxy`
+### 数据类型
+`string`
+### 默认值
+`""`
+### 说明
+http/https/socket5代理配置   
+```
+举个栗子:
+"http://127.0.0.1:1087"
+"https://user:pass@10.10.1.10:1080"
+"socks5://127.0.0.1:1080"
+```
+提示：貌似socket5代理不大好使，不知道为啥。。。
 - - -
 ## `language`
 ### 数据类型
